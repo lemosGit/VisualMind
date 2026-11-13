@@ -1,0 +1,231 @@
+{
+  "main": {
+    "id": "0795d14cbfb10924",
+    "type": "split",
+    "children": [
+      {
+        "id": "009eb25a4450b1ee",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "268590f494c60695",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "claude/Guia-Front-end/guia-arquitetura-frontend-com-ia.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "guia-arquitetura-frontend-com-ia"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "103d269300d4c297",
+    "type": "split",
+    "children": [
+      {
+        "id": "a372a288dee0d787",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bae2f948c9e3a031",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de ficheiros"
+            }
+          },
+          {
+            "id": "32b2c16c89c8da5d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "63bc8deeb31278cf",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 363.55859375
+  },
+  "right": {
+    "id": "a27d3a2fb7230075",
+    "type": "split",
+    "children": [
+      {
+        "id": "f8f0f2768c34456b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ea540d1023ca4a4b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "python/estudo_backend/01_python/EXERCICIOS.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos"
+            }
+          },
+          {
+            "id": "c4788fb61539e0e0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "python/estudo_backend/01_python/EXERCICIOS.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links Externos"
+            }
+          },
+          {
+            "id": "b23648bf380536fa",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "43d5f28c477e7b2f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "e414facc6a407e40",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "python/estudo_backend/01_python/EXERCICIOS.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Índice"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir Quick Switcher": false,
+      "graph:Abrir Visualização de diagrama de grafo": false,
+      "canvas:Criar novo Canvas": false,
+      "daily-notes:Abrir nota de hoje": false,
+      "templates:Inserir templates": false,
+      "command-palette:Abrir paleta de comando": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "bae2f948c9e3a031",
+  "lastOpenFiles": [
+    "My-Projects/ArquiGenius/MVP/01_VISAO_MVP.md",
+    "gihub/MODELO_GESTAO_TAREFAS.md",
+    "docs/Aprendizado com IA- minha metodologia.md",
+    "My-Projects/ArquiGenius/pitch-deck.md",
+    "My-Projects/ArquiGenius/MVP/03_SUGESTOES_E_DECISOES.md",
+    "My-Projects/ArquiGenius/MVP/02_REQUISITOS_MVP.md",
+    "My-Projects/ArquiGenius/MVP/rascunho MVP.md",
+    "My-Projects/ArquiGenius/MVP",
+    "My-Projects/ArquiGenius/Visão da Plataforma.md",
+    "My-Projects/ArquiGenius/roadmap.md",
+    "My-Projects/ArquiGenius/prd.md",
+    "My-Projects/ArquiGenius/business-model-canvas.md",
+    "claude/Guia-Front-end/guia-arquitetura-frontend-com-ia.md",
+    "Arquitetura_Sisitemas/ARQUITETURA_KERO_ESTUDO.md",
+    "2026-09-06.md",
+    "Metodologias.md",
+    "docs/docs/Appypay/appypay_integracao_sandbox.md",
+    "docs/docs/42/miniRT/github/00_DISTRIBUICAO_GERAL.md",
+    "Sem título 1.md",
+    "Sem título 1.base",
+    "Sem título.md",
+    "Sem título.base",
+    "netpractice-blocos-mascaras.md",
+    "github_cli_visual_mind/gh_alias.md",
+    "github_cli_visual_mind/00_indice.md",
+    "Videos-Claude-Code/Youtube/Ignorar navegação Criar Imagem do avatar                                            Como eu uso o Claude Code (Workflow Anti-Vibe Coding).md",
+    "Videos-Claude-Code/Youtube/Comece a usar CLAUDE CODE agora -> Fernanda Kipper.md",
+    "Videos-Claude-Code/Youtube",
+    "Videos-Claude-Code/Sem título.md",
+    "Videos-Claude-Code",
+    "My-Projects/Genius_Convites/skalidraw/Convite_inteligente.excalidraw",
+    "My-Projects/Genius_Convites/skalidraw",
+    "My-Projects/Genius_Convites/Convite_inteligente.excalidraw",
+    "metodologia_estudo_IA/Sem título.canvas",
+    "42/miniRT/Learn/04_intersecoes_esfera_plano.md",
+    "gihub",
+    "github_cli_visual_mind"
+  ]
+}

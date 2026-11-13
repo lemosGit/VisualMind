@@ -1,0 +1,35 @@
+6. Guardar funções em listas
+
+Como funções são objetos, podemos colocá-las numa lista.
+
+def somar(numero):
+    return numero + 10
+
+
+def multiplicar(numero):
+    return numero * 10
+
+
+operacoes = [
+    somar,
+    multiplicar,
+]
+
+Podemos percorrer a lista:
+
+for operacao in operacoes:
+    print(operacao(5))
+
+Resultado:
+
+15
+50
+
+Em Python:
+
+lista
+ ├── função A
+ ├── função B
+ └── função C
+
+Isso permite construir sistemas baseados em estratégias.
